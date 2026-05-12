@@ -1,14 +1,14 @@
 {
   "name": "@openfang/whatsapp-gateway",
   "version": "0.1.0",
-  "description": "WhatsApp Web gateway for OpenFang — QR code login, bidirectional messaging via Baileys",
+  "description": "WhatsApp Web gateway for OpenFang \u2014 QR code login, bidirectional messaging via Baileys",
   "bin": {
     "openfang-whatsapp-gateway": "./index.js"
   },
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node init && node index.js"
   },
   "dependencies": {
     "@whiskeysockets/baileys": "^6",
