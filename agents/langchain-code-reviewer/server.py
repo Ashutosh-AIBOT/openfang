@@ -25,6 +25,8 @@ import uvicorn
 
 from agent import CodeReviewAgent
 
+import utils.transport
+import utils.session
 # ---------------------------------------------------------------------------
 # Config
 # ---------------------------------------------------------------------------
